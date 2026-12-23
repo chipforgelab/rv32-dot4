@@ -1,0 +1,22 @@
+
+4. Printing statistics.
+
+=== rv32_core ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2767 wires
+     5243 wire bits
+     2767 public wires
+     5243 public wire bits
+       13 ports
+      206 port bits
+     2996 cells
+      191   CCU2C
+      268   L6MUX21
+     1883   LUT4
+        4   MULT18X18D
+      586   PFUMX
+       32   TRELLIS_DPR16X4
+       32   TRELLIS_FF
+

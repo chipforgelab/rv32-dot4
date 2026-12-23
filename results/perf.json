@@ -1,0 +1,17 @@
+{
+ "base": {
+  "images": 540,
+  "correct": 519,
+  "cycles_mean": 9458.4,
+  "cycles_min": 9449,
+  "cycles_max": 9464
+ },
+ "dot": {
+  "images": 540,
+  "correct": 519,
+  "cycles_mean": 2817.4,
+  "cycles_min": 2808,
+  "cycles_max": 2823
+ },
+ "speedup": 3.36
+}

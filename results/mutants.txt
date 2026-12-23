@@ -1,0 +1,11 @@
+抓到 sltu 误用有符号比较 FAIL program=0 executed_before=0
+抓到 sra 误为逻辑右移 FAIL program=0 executed_before=0
+抓到 dot4 第 4 路按无符号处理 FAIL program=0 executed_before=0
+抓到 dot4 累加位宽少 2 位 FAIL program=1 executed_before=389
+抓到 mulhsu 第二操作数误为有符号 FAIL program=0 executed_before=0
+抓到 lbu 误做符号扩展 FAIL program=0 executed_before=0
+抓到 sh 字节使能错误 FAIL program=0 executed_before=0
+抓到 jalr 未清零最低位 FAIL program=0 executed_before=0
+抓到 bge 相等时不跳转 FAIL program=0 executed_before=0
+抓到 x0 可被写入 FAIL program=0 executed_before=0
+TOTAL 10/10
